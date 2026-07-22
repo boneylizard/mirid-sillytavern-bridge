@@ -251,11 +251,13 @@ function renderSettings() {
     panel.innerHTML = `
         <div class="inline-drawer">
             <div class="inline-drawer-toggle inline-drawer-header">
-                <b>Mirid Bridge</b>
+                <b>Mirid AI Backend</b>
                 <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
             </div>
             <div class="inline-drawer-content">
-                <p>Let SillyTavern use Mirid's local models, voices, microphone transcription, and image engine.</p>
+                <p><a href="https://mirid.ai" target="_blank" rel="noopener noreferrer">Mirid</a> is a Windows desktop app for downloading, running, and talking to AI models. It can run GGUF models locally or connect to hosted AI providers.</p>
+                <p>This extension lets SillyTavern use a running Mirid app for chat, character voices, speech recognition, and image generation. It does not install Mirid or models.</p>
+                <p><a href="https://github.com/boneylizard/Eloquent/releases/latest" target="_blank" rel="noopener noreferrer">Download Mirid for Windows</a>, open it, then connect below.</p>
                 ${settingRow('Mirid address', '<input id="mirid_bridge_url" class="text_pole" type="url">', 'Use the address shown by Mirid. Local installs usually use port 8000.')}
                 ${settingRow('Remote-access password', '<input id="mirid_bridge_password" class="text_pole" type="password" autocomplete="off">', 'Leave blank on localhost unless Mirid has a password.')}
                 <div class="mirid-bridge-actions">

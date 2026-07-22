@@ -1,6 +1,14 @@
-# Mirid Bridge for SillyTavern
+# Mirid AI Backend for SillyTavern
 
-Mirid Bridge lets SillyTavern use a running Mirid desktop installation without a SillyTavern server plugin.
+[Mirid](https://mirid.ai) is a Windows desktop app for downloading, running and talking to AI models. It can run GGUF models on your computer or connect to hosted AI providers, with built-in tools for voices, speech recognition and image generation.
+
+This extension connects SillyTavern to a running Mirid installation. It does not install Mirid or download models by itself.
+
+## Before you begin
+
+1. [Download and install the current Mirid release](https://github.com/boneylizard/Eloquent/releases/latest).
+2. Open Mirid and complete its first-run setup.
+3. Install this extension in SillyTavern.
 
 ## What works
 
@@ -14,7 +22,7 @@ Mirid Bridge lets SillyTavern use a running Mirid desktop installation without a
 
 1. In SillyTavern, open **Extensions** and choose **Install extension**.
 2. Paste `https://github.com/boneylizard/mirid-sillytavern-bridge`.
-3. Restart SillyTavern, then expand **Mirid Bridge** under Extensions.
+3. Restart SillyTavern, then expand **Mirid AI Backend** under Extensions.
 
 For local development, copy this folder to `SillyTavern/public/scripts/extensions/third-party/mirid-bridge`.
 
